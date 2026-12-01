@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.zona-arrastre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #ccc;
+    padding: 20px;
+    text-align: center;
+    margin: 20px auto;
+    background-color: #f9f9f9;
+    max-width: 500px;
+    height: 100px;
+}
+
+.zona-carga {
+    display: flex;
+    padding: 20px;
+    max-width: 150vh;
+    height: 80vh;
+    margin: 10px auto;
+    box-shadow: 0px 0px 20px #ccc;
+}
+
+img {
+    margin: auto;
+    max-width: 100vh;
+    height: 50vh;
+}
+
+video {
+    margin: auto;
+    max-width: 100vh;
+    height: 50vh;
+}
+
+.borde-barra {
+    margin: auto;
+    border: 4px solid #75c400;
+    width: 500px;
+    padding: 5px;
+    border-radius: 50px;
+}
+
+.barra {
+    width: 0%;
+    height: 10px;
+    background-color: #75c400;
+    border-radius: 50px;
+}
